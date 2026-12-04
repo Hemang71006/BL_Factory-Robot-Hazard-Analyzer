@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Project Name : Factory Robot Hazard Analyzer
- * Use Case     : UC7 - Machinery State Risk Mapping
+ * Use Case     : UC8 - Fully Modular OOPS-Compliant
  * Author       : Hemang
  * Date         : 05-11-2026
  *
