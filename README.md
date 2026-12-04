@@ -94,28 +94,31 @@ The application follows a modular object-oriented design. Each class has a speci
 
 ```text
 BL_Factory-Robot-Hazard-Analyzer/
-│
-├── .gitignore
-├── README.md
-├── pom.xml
-│
-└── src/
-    ├── main/
-    │   └── java/
-    │       └── factoryrobot/
-    │           ├── FactoryRobotHazardAnalyzer.java
-    │           ├── RobotHazardInput.java
-    │           ├── HazardValidator.java
-    │           ├── MachineryRiskMapper.java
-    │           ├── HazardRiskCalculator.java
-    │           └── RobotSafetyException.java
-    │
-    └── test/
-        └── java/
-            └── factoryrobot/
-                ├── HazardValidatorTest.java
-                ├── MachineryRiskMapperTest.java
-                └── HazardRiskCalculatorTest.java
+|
++-- .gitignore
++-- README.md
++-- pom.xml
+|
++-- src/
+    +-- main/
+    |   +-- java/
+    |       +-- factoryrobot/
+    |           +-- FactoryRobotHazardAnalyzer.java
+    |           +-- RobotHazardInput.java
+    |           +-- HazardValidator.java
+    |           +-- MachineryRiskMapper.java
+    |           +-- HazardRiskCalculator.java
+    |           +-- RobotSafetyException.java
+    |
+    +-- test/
+        +-- java/
+            +-- factoryrobot/
+                +-- FactoryRobotHazardAnalyzerTest.java
+                +-- HazardRiskCalculatorTest.java
+                +-- HazardValidatorTest.java
+                +-- MachineryRiskMapperTest.java
+                +-- RobotHazardInputTest.java
+                +-- RobotSafetyExceptionTest.java
 ```
 
 ## How to Run the Project
